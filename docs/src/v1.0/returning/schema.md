@@ -1,23 +1,33 @@
 # Schema
 
-Explains how data is organized and what kind of data can be stored in the system. It helps keep data clear, consistent, and easy to use.
+::: warning
+Data structure taken from the backend `main` branch (7331cc7), not yet validated by an engineer. The `dev` branch does not contain this module yet. There is no separate collection for returns. A rejected return sets the status back to approved.
+:::
 
-## borrow-requests
+## documents
 
-```ts
-import type { IBorrowRequestEntity } from './interface'
+Document status changes back to available after the return is approved
 
-export type TypeFieldDate = 'created_at' | 'updated_at' | 'borrow_date' | 'return_date'
+- `_id`
+- `status (borrowed|available)`
+- `borrows[]`
 
-export const collectionName = 'borrow-requests'
+## documents.borrows[]
 
-export class BorrowRequestEntity {
-  constructor(public data: IBorrowRequestEntity) {}
+Return is recorded on the borrow entry
 
-  public generateDate(field: TypeFieldDate) {
-    this.data[field] = new Date()
-  }
-}
+- `_id`
+- `requested_by { _id, label, email }`
+- `return_due_date`
+- `status (approved|returning|returned)`
+- `returning_at`
 
-```
+## activities
+
+One record for each return action
+
+- `_id`
+- `notes`
+- `user { _id, label, email }`
+- `date`
 

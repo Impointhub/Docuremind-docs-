@@ -1,23 +1,44 @@
 # Schema
 
-Explains how data is organized and what kind of data can be stored in the system. It helps keep data clear, consistent, and easy to use.
+::: warning
+Data structure taken from the backend `main` branch (7331cc7), not yet validated by an engineer. The `dev` branch does not contain this module yet.
+:::
 
 ## documents
 
-```ts
-import type { IDocumentEntity } from './interface'
+Archived document and its current position
 
-export type TypeFieldDate = 'created_at' | 'updated_at'
+- `_id`
+- `code`
+- `name`
+- `type`
+- `status (available|borrowed)`
+- `owner { _id, label }`
+- `vault { _id, label }`
+- `rack { _id, label }`
+- `issued_date`
+- `due_date_reminder`
+- `expired_date`
+- `notes`
+- `cover`
+- `cover_mime`
+- `document_files[] { document, document_mime }`
+- `borrows[]`
+- `created_at`
+- `updated_at`
+- `created_by { _id, label, email }`
+- `updated_by { _id, label, email }`
 
-export const collectionName = 'documents'
+## documents.borrows[]
 
-export class DocumentEntity {
-  constructor(public data: IDocumentEntity) {}
+Borrowing history stored inside the document
 
-  public generateDate(field: TypeFieldDate) {
-    this.data[field] = new Date()
-  }
-}
-
-```
+- `_id`
+- `reason_for_borrowing`
+- `required_date`
+- `return_due_date`
+- `requested_by { _id, label, email }`
+- `requested_at`
+- `status (pending|approved|rejected|returning|returned)`
+- `returning_at`
 
