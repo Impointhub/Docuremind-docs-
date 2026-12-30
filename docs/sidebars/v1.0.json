@@ -1,0 +1,279 @@
+[
+  {
+    "text": "Documentation",
+    "items": [
+      {
+        "text": "Introduction",
+        "link": "/v1.0/"
+      },
+      {
+        "text": "Sitemap",
+        "link": "/v1.0/sitemap"
+      }
+    ]
+  },
+  {
+    "text": "Features",
+    "items": [
+      {
+        "text": "Authentication",
+        "collapsed": "true",
+        "items": [
+          {
+            "text": "About",
+            "link": "/v1.0/authentication/about"
+          },
+          {
+            "text": "Schema",
+            "link": "/v1.0/authentication/schema"
+          },
+          {
+            "text": "Signin",
+            "link": "/v1.0/authentication/signin/"
+          },
+          {
+            "text": "Reset Password",
+            "link": "/v1.0/authentication/reset-password/"
+          },
+          {
+            "text": "Verify Account",
+            "link": "/v1.0/authentication/verify-account/"
+          }
+        ]
+      },
+      {
+        "text": "Users",
+        "collapsed": "true",
+        "items": [
+          {
+            "text": "About",
+            "link": "/v1.0/users/about"
+          },
+          {
+            "text": "Schema",
+            "link": "/v1.0/users/schema"
+          },
+          {
+            "text": "Create",
+            "link": "/v1.0/users/create/"
+          },
+          {
+            "text": "Update",
+            "link": "/v1.0/users/update/"
+          },
+          {
+            "text": "List",
+            "link": "/v1.0/users/list/"
+          },
+          {
+            "text": "Delete",
+            "link": "/v1.0/users/delete/"
+          },
+          {
+            "text": "Read",
+            "link": "/v1.0/users/read/"
+          }
+        ]
+      },
+      {
+        "text": "Owners",
+        "collapsed": "true",
+        "items": [
+          {
+            "text": "About",
+            "link": "/v1.0/owners/about"
+          },
+          {
+            "text": "Schema",
+            "link": "/v1.0/owners/schema"
+          },
+          {
+            "text": "Create",
+            "link": "/v1.0/owners/create/"
+          },
+          {
+            "text": "Update",
+            "link": "/v1.0/owners/update/"
+          },
+          {
+            "text": "Delete",
+            "link": "/v1.0/owners/delete/"
+          },
+          {
+            "text": "List",
+            "link": "/v1.0/owners/list/"
+          }
+        ]
+      },
+      {
+        "text": "Vaults",
+        "collapsed": "true",
+        "items": [
+          {
+            "text": "About",
+            "link": "/v1.0/vaults/about"
+          },
+          {
+            "text": "Schema",
+            "link": "/v1.0/vaults/schema"
+          },
+          {
+            "text": "Create",
+            "link": "/v1.0/vaults/create/"
+          },
+          {
+            "text": "Update",
+            "link": "/v1.0/vaults/update/"
+          },
+          {
+            "text": "Delete",
+            "link": "/v1.0/vaults/delete/"
+          },
+          {
+            "text": "List",
+            "link": "/v1.0/vaults/list/"
+          },
+          {
+            "text": "Read",
+            "link": "/v1.0/vaults/read/"
+          }
+        ]
+      },
+      {
+        "text": "Documents",
+        "collapsed": "true",
+        "items": [
+          {
+            "text": "About",
+            "link": "/v1.0/documents/about"
+          },
+          {
+            "text": "Schema",
+            "link": "/v1.0/documents/schema"
+          },
+          {
+            "text": "Create",
+            "link": "/v1.0/documents/create/"
+          },
+          {
+            "text": "Read",
+            "link": "/v1.0/documents/read/"
+          },
+          {
+            "text": "Update",
+            "link": "/v1.0/documents/update/"
+          },
+          {
+            "text": "Delete",
+            "link": "/v1.0/documents/delete/"
+          },
+          {
+            "text": "List",
+            "link": "/v1.0/documents/list/"
+          }
+        ]
+      },
+      {
+        "text": "Dashboard & Reminder",
+        "collapsed": "true",
+        "items": [
+          {
+            "text": "About",
+            "link": "/v1.0/dashboard-reminder/about"
+          },
+          {
+            "text": "Schema",
+            "link": "/v1.0/dashboard-reminder/schema"
+          },
+          {
+            "text": "Expired Document",
+            "link": "/v1.0/dashboard-reminder/expired-document/"
+          }
+        ]
+      },
+      {
+        "text": "Borrowing",
+        "collapsed": "true",
+        "items": [
+          {
+            "text": "About",
+            "link": "/v1.0/borrowing/about"
+          },
+          {
+            "text": "Schema",
+            "link": "/v1.0/borrowing/schema"
+          },
+          {
+            "text": "Borrow Request",
+            "link": "/v1.0/borrowing/borrow-request/"
+          },
+          {
+            "text": "Approve Borrow",
+            "link": "/v1.0/borrowing/approve-borrow/"
+          },
+          {
+            "text": "Reject Borrow",
+            "link": "/v1.0/borrowing/reject-borrow/"
+          }
+        ]
+      },
+      {
+        "text": "Returning",
+        "collapsed": "true",
+        "items": [
+          {
+            "text": "About",
+            "link": "/v1.0/returning/about"
+          },
+          {
+            "text": "Schema",
+            "link": "/v1.0/returning/schema"
+          },
+          {
+            "text": "Return Document",
+            "link": "/v1.0/returning/return-document/"
+          },
+          {
+            "text": "Approve Return",
+            "link": "/v1.0/returning/approve-return/"
+          }
+        ]
+      },
+      {
+        "text": "User Activities",
+        "collapsed": "true",
+        "items": [
+          {
+            "text": "About",
+            "link": "/v1.0/user-activities/about"
+          },
+          {
+            "text": "Schema",
+            "link": "/v1.0/user-activities/schema"
+          },
+          {
+            "text": "List",
+            "link": "/v1.0/user-activities/list/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Resources",
+    "items": [
+      {
+        "text": "Architecture Decision Records",
+        "link": "/v1.0/architecture-decision-records/"
+      },
+      {
+        "text": "Development Roadmap",
+        "link": "/v1.0/development-roadmap/"
+      },
+      {
+        "text": "Developer Resources",
+        "link": "/v1.0/developer-resources/"
+      }
+    ]
+  }
+]

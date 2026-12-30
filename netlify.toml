@@ -1,0 +1,11 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+  # Install explicitly: deploys made through the Netlify CLI run this command
+  # without installing dependencies first. It is a quick no-op when they exist.
+  command = "bun install --frozen-lockfile && bun run docs:build"
+  publish = "docs/.vitepress/dist"
+
+[build.environment]
+  # mermaid 12 requires Node 22.12 or later.
+  NODE_VERSION = "22"
