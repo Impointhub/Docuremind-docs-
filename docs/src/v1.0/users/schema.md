@@ -1,40 +1,25 @@
 # Schema
 
-Explains how data is organized and what kind of data can be stored in the system. It helps keep data clear, consistent, and easy to use.
+::: warning
+Data structure taken from the backend `main` branch (7331cc7), not yet validated by an engineer. The `dev` branch does not contain this module yet.
+:::
 
 ## users
 
-```ts
-import { type IUserEntity } from './interface'
+Account that can sign in to DocuRemind
 
-export const collectionName = 'users'
-
-export class UserEntity {
-  constructor(public data: IUserEntity) {}
-
-  public trimmedUsername() {
-    this.data.trimmed_username = this.data.username?.split(' ').join('').toLocaleLowerCase()
-  }
-
-  public trimmedEmail() {
-    if (!this.data.email) {
-      return
-    }
-    // separate prefix / username and domain
-    let prefix = this.data.email.split('@')[0]
-    const domain = this.data.email.split('@')[1]
-    if (!domain) {
-      return
-    }
-    // remove dot
-    prefix = prefix.split('.').join('')
-    // remove email subaddressing, also known as plus sign (+) trick,
-    // is popularized by Gmail and now supported by most email providers
-    prefix = prefix.split('+')[0]
-    // combine prefix and domain
-    this.data.trimmed_email = `${prefix.toLocaleLowerCase()}@${domain.toLocaleLowerCase()}`
-  }
-}
-
-```
+- `_id`
+- `name`
+- `username`
+- `trimmed_username (unique check, ignores spaces)`
+- `email`
+- `trimmed_email (unique check, ignores dot and +)`
+- `password`
+- `role (admin|user)`
+- `is_email_verified`
+- `email_verification_code`
+- `email_verified_at`
+- `reset_password_link`
+- `created_at`
+- `updated_at`
 

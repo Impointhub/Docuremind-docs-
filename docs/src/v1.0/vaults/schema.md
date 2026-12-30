@@ -1,23 +1,26 @@
 # Schema
 
-Explains how data is organized and what kind of data can be stored in the system. It helps keep data clear, consistent, and easy to use.
+::: warning
+Data structure taken from the backend `main` branch (7331cc7), not yet validated by an engineer. The `dev` branch does not contain this module yet.
+:::
 
 ## vaults
 
-```ts
-import type { IVaultEntity } from './interface'
+Storage place for physical documents
 
-export type TypeFieldDate = 'created_at' | 'updated_at'
+- `_id`
+- `code (required, unique)`
+- `name (required, unique)`
+- `racks[] (required)`
+- `created_at`
+- `updated_at`
+- `created_by { _id, label, email }`
+- `updated_by { _id, label, email }`
 
-export const collectionName = 'vaults'
+## vaults.racks[]
 
-export class VaultEntity {
-  constructor(public data: IVaultEntity) {}
+Rack inside a vault
 
-  public generateDate(field: TypeFieldDate) {
-    this.data[field] = new Date()
-  }
-}
-
-```
+- `code`
+- `name`
 

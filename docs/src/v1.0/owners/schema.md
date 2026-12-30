@@ -1,23 +1,19 @@
 # Schema
 
-Explains how data is organized and what kind of data can be stored in the system. It helps keep data clear, consistent, and easy to use.
+::: warning
+Data structure taken from the backend `main` branch (7331cc7), not yet validated by an engineer. The `dev` branch does not contain this module yet.
+:::
 
 ## owners
 
-```ts
-import type { IOwnerEntity } from './interface'
+Party that owns a document
 
-export type TypeFieldDate = 'created_at' | 'updated_at'
-
-export const collectionName = 'owners'
-
-export class OwnerEntity {
-  constructor(public data: IOwnerEntity) {}
-
-  public generateDate(field: TypeFieldDate) {
-    this.data[field] = new Date()
-  }
-}
-
-```
+- `_id`
+- `name (required, unique)`
+- `code`
+- `notes`
+- `created_at`
+- `updated_at`
+- `created_by { _id, label, email }`
+- `updated_by { _id, label, email }`
 

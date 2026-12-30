@@ -1,23 +1,27 @@
 # Schema
 
-Explains how data is organized and what kind of data can be stored in the system. It helps keep data clear, consistent, and easy to use.
+::: warning
+Data structure taken from the backend `main` branch (7331cc7), not yet validated by an engineer. The `dev` branch does not contain this module yet. A `reminders` collection is defined in the code, but the reminder flow does not write to it.
+:::
 
-## reminders
+## documents (Expired Document card)
 
-```ts
-import type { IReminderEntity } from './interface'
+Shows documents with expired_date within 7 days or earlier, or due_date_reminder equal to today
 
-export type TypeFieldDate = 'created_at' | 'updated_at' | 'send_date'
+- `_id`
+- `code`
+- `name`
+- `expired_date`
+- `due_date_reminder`
 
-export const collectionName = 'reminders'
+## documents (return reminder email)
 
-export class ReminderEntity {
-  constructor(public data: IReminderEntity) {}
+Selects borrowed documents whose return_due_date is 7 days from today
 
-  public generateDate(field: TypeFieldDate) {
-    this.data[field] = new Date()
-  }
-}
-
-```
+- `_id`
+- `code`
+- `name`
+- `status (borrowed)`
+- `borrows[].return_due_date`
+- `borrows[].requested_by { _id, label, email }`
 
