@@ -2,23 +2,51 @@
 
 ## 2.1.S1. Administrator creates a new user.
 
-- `GIVEN` the administrator is logged in
-- `WHEN` the administrator navigates to the master user page
-- `AND` enters a unique username
-- `AND` enters a unique email
-- `AND` selects a valid role (administrator or user)
-- `AND` optionally enters a full name
-- `AND` enters a password
-- `AND` clicks the save button
-- `THEN` the new user should be created successfully
 
-::: info
-Screen reference only. It does not show this scenario’s result.
-:::
+- `GIVEN` user visit the `/users` page
 
-![2.1.S1](./OV-users-1.jpg){.landscape-img}
+![2.1.S1](./2.1.S1-1.jpg){.landscape-img}
 
+- `WHEN` user click the "Create" button
+
+![2.1.S1](./2.1.S1-2.jpg){.landscape-img}
+
+- `AND` user enter "nadiademo" in the "Username" field
+
+![2.1.S1](./2.1.S1-3.jpg){.landscape-img}
+
+- `AND` user enter "nadia@example.com" in the "Email" field
+
+![2.1.S1](./2.1.S1-4.jpg){.landscape-img}
+
+- `AND` user enter "Demo@12345" in the "Password" field
+
+![2.1.S1](./2.1.S1-5.jpg){.landscape-img}
+
+- `AND` user enter "Nadia Demo" in the "Name" field
+
+![2.1.S1](./2.1.S1-6.jpg){.landscape-img}
+
+- `AND` user see that "Role" is prefilled with "User"
+
+![2.1.S1](./2.1.S1-7.jpg){.landscape-img}
+
+- `AND` user click the "Save" button
+
+![2.1.S1](./2.1.S1-8.jpg){.landscape-img}
+
+- `AND` user is on `/users`, and no message is shown
+
+![2.1.S1](./2.1.S1-9.jpg){.landscape-img}
+
+- `AND` user enter "nadiademo" in the "Search..." field
+
+![2.1.S1](./2.1.S1-10.jpg){.landscape-img}
+
+- `THEN` user see "nadiademo" in the user list
+
+![2.1.S1](./2.1.S1-11.jpg){.landscape-img}
 
 ---
 
-Source: Dev 3907
+Source: Dev 3907. Mockup recorded on running application
