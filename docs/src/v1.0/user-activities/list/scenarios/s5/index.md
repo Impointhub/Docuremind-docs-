@@ -1,6 +1,6 @@
 # Scenario 9.1. List User Activities
 
-## 9.1.S5. Menampilkan record aktifitas (approve, reject) docuremind pada halaman user activities.
+## 9.1.S5. Display DocuRemind activity records (approve, reject) on the User Activities page.
 
 - `GIVEN` user visit the `/user-activities` page
 

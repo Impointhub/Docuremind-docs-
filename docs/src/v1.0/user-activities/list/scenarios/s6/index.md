@@ -1,6 +1,6 @@
 # Scenario 9.1. List User Activities
 
-## 9.1.S6. Menampilkan perubahan copywriting untuk semua aktifitas pada docuremind sesuai dengan pattern.
+## 9.1.S6. Display updated copywriting for all DocuRemind activities according to the pattern.
 
 - `GIVEN` user visit the `/user-activities` page
 
